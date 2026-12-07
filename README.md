@@ -24,7 +24,7 @@ A simple Python-based voice assistant that recognizes spoken commands and perfor
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/RuchithaReddy95/OIBSIP_VoiceAssistant_01.git
    ```
 
 2. Navigate into the project folder:
