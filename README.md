@@ -1,85 +1,71 @@
-OIBSIP_VoiceAssistant_01
+# Voice Assistant using Python
 
-Description:
-Python-based voice assistant that can speak, play songs on YouTube, open websites,and convert speech to text.
+A simple Python-based voice assistant that recognizes spoken commands and performs basic tasks such as opening websites, playing songs through YouTube search, telling the current time, and converting speech to text.
 
---------------------------------------------------------------
-TABLE OF CONTENTS
+## Features
 
-- Installation
-- How to Use
-- Description of Commands
-- Tech Used
-- Contributions
-- Methodology
+- Speech recognition using your microphone
+- Text-to-speech responses
+- Open Google and YouTube
+- Search and play songs through YouTube
+- Tell the current time
+- Stop the assistant using voice commands
 
---------------------------------------------------------------
-INSTALLATION
+## Technologies Used
 
-1. Download this repository as a ZIP file or clone it.
-2. Extract the folder.
-3. Open the folder and locate voice_assistant.py
-4. Run the script using Python:
+- Python
+- SpeechRecognition
+- pyttsx3
+- datetime
+- webbrowser
 
-   python voice_assistant.py
+## Installation
 
-Note: Make sure you have installed all required libraries:
+1. Clone this repository:
 
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd OIBSIP_VoiceAssistant_01
+   ```
+
+3. Install the required libraries:
+
+   ```bash
    pip install SpeechRecognition pyttsx3
+   ```
 
-Important: If pyaudio gives errors on Windows, follow PyAudio installation instructions.
+4. Run the application:
 
---------------------------------------------------------------
-HOW TO USE
+   ```bash
+   python voice_assistant.py
+   ```
 
-1. Run the script: python voice_assistant.py
-2. The assistant will greet you: "Hello. I am ready."
-3. Speak your commands clearly.
-4. To stop the assistant, say: Stop, Exit, or Goodbye.
+**Note:** Microphone access and the appropriate audio dependencies are required. PyAudio installation may need additional setup depending on your operating system.
 
---------------------------------------------------------------
-DESCRIPTION OF COMMANDS
+## Available Commands
 
-Command                       | Function
-------------------------------|------------------------------------------
-Open Google                   | Opens Google in your default browser
-Open YouTube                  | Opens YouTube in your default browser
-Play [song name]              | Plays the specified song on YouTube search results
-Time / What is the time       | Tells the current time
-Stop / Exit / Goodbye         | Stops the voice assistant
-Anything else                 | Repeats back what you said
+| Voice Command         | Action                           |
+|---                    |                               ---|
+| Open Google           | Opens Google                     |
+| Open YouTube          | Opens YouTube                    |
+| Play [song name]      | Searches for the song on YouTube |
+| What is the time?     | Announces the current time       |
+| Stop / Exit / Goodbye | Stops the assistant              |
 
-Note: Speak clearly for accurate recognition. If the assistant cannot understand, it will prompt you to try again.
+## How It Works
 
---------------------------------------------------------------
-TECH USED
+1. Initializes the text-to-speech engine.
+2. Listens for voice input through the microphone.
+3. Converts speech into text.
+4. Identifies the requested command.
+5. Performs the corresponding action.
+6. Continues listening until a stop command is received.
 
-- Language: Python
-- Libraries: SpeechRecognition, pyttsx3, datetime, webbrowser
+## Author
 
---------------------------------------------------------------
-CONTRIBUTIONS
-
-- Follow the CONTRIBUTING.md guidelines to contribute.
-- Pull requests are welcome!
-
---------------------------------------------------------------
-METHODOLOGY
-
-Voice Assistant Workflow:
-
-1. Initialization: Load text-to-speech engine (pyttsx3) and greet the user.
-2. Listen to Commands: Use SpeechRecognition to capture microphone input.
-3. Parse Commands: Detect keywords like play, open, time, stop.
-4. Execute Actions:
-   - Open websites → webbrowser.open()
-   - Play songs → Open YouTube search page for the song
-   - Tell time → datetime
-   - Repeat speech → Echo user input
-5. Stop on Command: If user says stop, exit, or goodbye, assistant exits gracefully.
-
---------------------------------------------------------------
-
-Author: @Ruchitha
-
-THANK YOU!
+**Ruchitha**
